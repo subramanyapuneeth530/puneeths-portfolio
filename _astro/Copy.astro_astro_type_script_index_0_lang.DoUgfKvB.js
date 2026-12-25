@@ -1,0 +1,1 @@
+import{t as e}from"./toast.BIZEpvL8.js";for(let t of document.querySelectorAll(`[data-copy]`))t.addEventListener(`click`,()=>navigator.clipboard.writeText(t.dataset.copy).then(()=>e(t.dataset.done),()=>e(t.dataset.copy)));

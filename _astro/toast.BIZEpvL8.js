@@ -1,0 +1,1 @@
+var e=0;function t(t){let n=document.querySelector(`.toast`);n&&(clearTimeout(e),n.textContent=``,n.hidePopover?.(),n.showPopover?.(),requestAnimationFrame(()=>n.textContent=t),e=window.setTimeout(()=>n.hidePopover?.(),4e3))}export{t};

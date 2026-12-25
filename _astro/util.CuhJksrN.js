@@ -1,0 +1,1 @@
+var e=()=>matchMedia(`(prefers-reduced-motion: reduce)`).matches;function t(e,t,n){let r=!1,i=new IntersectionObserver(e=>{let i=e[e.length-1].isIntersecting;i!==r&&((r=i)?t():n())});return i.observe(e),()=>{i.disconnect(),r&&n()}}export{e as n,t};
